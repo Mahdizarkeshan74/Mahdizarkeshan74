@@ -1,8 +1,8 @@
 # Hi, I'm Mahdi Zarkeshan 👋
 
-**Electrical engineer (M.Sc.) focused on embedded software**, based in Berlin, Germany.
+I'm an electrical engineer (M.Sc.) in Berlin. I develop embedded software in C/C++, program in Python and design circuit boards.
 
-I write bare-metal firmware for STM32 microcontrollers in C/C++, and I know the way to a finished device: circuit and PCB design, debugging, testing, flashing and commissioning.
+I enjoy learning new things. My next goal is the world of Linux: I want to combine it with my experience in hardware and firmware and grow into Embedded Linux.
 
 ## What I work with
 
