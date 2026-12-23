@@ -33,7 +33,7 @@ I developed the software and designed the PCB on my own. The system collects sys
 
 ## Languages
 
-Persian (native) · German (B1) · English (basic, technical reading)
+Persian (native) · German (B2) · English (basic, technical reading)
 
 ## Contact
 
