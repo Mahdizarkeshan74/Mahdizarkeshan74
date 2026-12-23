@@ -2,13 +2,13 @@
 
 **Electrical engineer (M.Sc.) focused on embedded software**, based in Berlin, Germany.
 
-I have about 5 years of experience in electronics. I write bare-metal firmware for STM32 microcontrollers in C/C++, and I know the way to a finished device: circuit and PCB design, debugging, testing, flashing and commissioning.
+I write bare-metal firmware for STM32 microcontrollers in C/C++, and I know the way to a finished device: circuit and PCB design, debugging, testing, flashing and commissioning.
 
 ## What I work with
 
 - **Programming:** C, C++, Python
 - **Embedded:** STM32 (STM32Cube, HAL), ESP32, Raspberry Pi, UART, RS232, SPI, I²C
-- **Hardware:** Altium Designer, EAGLE, LTspice
+- **Hardware:** Altium Designer, KiCad, EAGLE, LTspice
 - **Test and tools:** oscilloscope, multimeter, functional testing, LabVIEW, Git
 - **Basic knowledge:** Embedded Linux, FPGA, VHDL
 
