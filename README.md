@@ -26,6 +26,12 @@ I developed the software and designed the PCB on my own. The system collects sys
 
 `STM32` `UART` `RS232` `PCB design`
 
+### [DMS adapter board](https://github.com/Mahdizarkeshan74/dms-adapters)
+
+A small KiCad board that connects strain gauge sensors to a measuring amplifier, for 4-wire and 6-wire sensors. Schematic and PCB layout are complete.
+
+`KiCad` `PCB design` `Strain gauge`
+
 ## Education
 
 - **M.Sc. Electrical Engineering, Nanoelectronics**, K. N. Toosi University of Technology, Tehran
