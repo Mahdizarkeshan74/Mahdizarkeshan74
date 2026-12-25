@@ -14,12 +14,6 @@ I enjoy learning new things. My next goal is the world of Linux: I want to combi
 
 ## Selected projects
 
-### Automatic pressure control for an air tank
-
-I designed the PCB and wrote the complete firmware on my own. The system restores the pressure automatically when it drops and sends pressure and system data over UART.
-
-`STM32G030` `C/C++` `STM32Cube` `HAL` `PCB design`
-
 ### STM32-based telemetry system
 
 I designed the circuit and PCB with Altium Designer. The system collects system data and sends it to a PC over UART and RS232.
