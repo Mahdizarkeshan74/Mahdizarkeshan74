@@ -10,7 +10,7 @@ I enjoy learning new things. My next goal is the world of Linux: I want to combi
 - **Embedded:** STM32 (STM32Cube, HAL), ESP32, Raspberry Pi, UART, RS232, SPI, I²C
 - **Hardware:** Altium Designer, KiCad, EAGLE, LTspice
 - **Test and tools:** oscilloscope, multimeter, functional testing, LabVIEW, Git
-- **Basic knowledge:** Embedded Linux, FPGA, VHDL
+- **Basic knowledge:** Computer Vision, Embedded Linux, FPGA, VHDL
 
 ## Selected projects
 
@@ -22,7 +22,7 @@ I designed the PCB and wrote the complete firmware on my own. The system restore
 
 ### STM32-based telemetry system
 
-I developed the software and designed the PCB on my own. The system collects system data and sends it to a PC over UART and RS232.
+I designed the circuit and PCB with Altium Designer. The system collects system data and sends it to a PC over UART and RS232.
 
 `STM32` `UART` `RS232` `PCB design`
 
