@@ -18,7 +18,7 @@ I enjoy learning new things. My next goal is the world of Linux: I want to combi
 
 I designed the PCB and wrote the complete firmware on my own. The system restores the pressure automatically when it drops and sends pressure and system data over UART.
 
-`STM32F103` `C/C++` `STM32Cube` `HAL` `PCB design`
+`STM32G030` `C/C++` `STM32Cube` `HAL` `PCB design`
 
 ### STM32-based telemetry system
 
